@@ -1,10 +1,15 @@
+#https://github.com/punimibu/snippets/blob/main/abc000.py
+
 from collections import deque
 from functools import cache
 import sys
-from functools import cache
 from typing import Any, Callable, Hashable, Iterable, TypeVar
+from heapq import heappush, heappop, heapify
+from bisect import bisect_left, bisect_right
+from itertools import accumulate, permutations, combinations
 
-sys.setrecursionlimit(10**6)  # 深い再帰でエラーにならないよう上限を緩和
+sys.setrecursionlimit(10**9)  # 深い再帰でエラーにならないよう上限を緩和
+INF = float('inf')
 
 """
 # === 使用例1：フィボナッチ数列（1次元DP） ===
@@ -402,3 +407,6 @@ class GenericDP:
 if __name__ == "__main__":
     N = int(input())
     A = list(map(int,input().split()))
+    #N,M = map(int,input().split())
+    ans = 0
+    res = []
